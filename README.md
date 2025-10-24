@@ -14,3 +14,17 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+<br>
+
+[![Solved.ac
+프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=hmon12)](https://solved.ac/hmon12)
+<br>
+
+<br>
+<a href="https://www.gitanimals.org/en_US?utm_medium=image&utm_source=tah195&utm_content=farm">
+<img
+  src="https://render.gitanimals.org/farms/tah195"
+  width="600"
+  height="300"
+/>
+</a>
